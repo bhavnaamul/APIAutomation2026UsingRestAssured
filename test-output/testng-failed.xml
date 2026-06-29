@@ -5,7 +5,8 @@
     <classes>
       <class name="enterprisepck.CreateBookingTest">
         <methods>
-          <include name="shouldCreateBooking"/>
+          <include name="shouldCreateBooking2"/>
+          <include name="shouldCreateBooking3"/>
         </methods>
       </class> <!-- enterprisepck.CreateBookingTest -->
     </classes>
