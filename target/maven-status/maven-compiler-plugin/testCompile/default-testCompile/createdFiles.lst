@@ -1,0 +1,10 @@
+com\models\api\requests\BookingDates.class
+com\tests\api\BookingRequestService.class
+com\testcases\BookingCreation.class
+com\models\api\requests\BookingDates$BookingDatesBuilder.class
+com\models\api\response\BookingDetails.class
+com\models\api\requests\BookRequest.class
+com\models\api\response\BookingResponseDates.class
+com\base\api\BaseService.class
+com\models\api\requests\BookRequest$BookRequestBuilder.class
+com\models\api\response\BookResponseDetails.class
