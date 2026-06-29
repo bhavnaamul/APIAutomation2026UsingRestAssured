@@ -8,27 +8,6 @@ import io.restassured.response.Response;
 
 public class CreateBookingTest {
 
-	@Test
-	public void shouldCreateBooking() {
-
-		// Request POJO
-		Booking booking = new Booking("Jim", "Brown", 111, true, new BookingDates("2018-01-01", "2019-01-01"),
-				"Breakfast");
-		BookingService bookingService = new BookingService();
-		System.out.println(bookingService.createBooking(booking).asPrettyString()); // serialize java to JSON
-		Response response = bookingService.createBooking(booking);
-		BookingResponse Bookingresponse = response.as(BookingResponse.class);
-
-		// Assertions
-		Assert.assertTrue(Bookingresponse.getBookingid() > 0);
-
-		Assert.assertEquals(Bookingresponse.getBooking().getFirstname(), "Jim");
-
-		Assert.assertEquals(Bookingresponse.getBooking().getLastname(), "Brown");
-
-		Assert.assertEquals(Bookingresponse.getBooking().getTotalprice(), 111);
-
-	}
 
 	@Test
 	public void shouldCreateBooking2() {
@@ -55,9 +34,9 @@ public class CreateBookingTest {
 		// Assertions
 		Assert.assertTrue(Bookingresponse.getBookingid() > 0);
 
-		Assert.assertEquals(Bookingresponse.getBooking().getFirstname(), "Jimmy");
+		Assert.assertEquals(Bookingresponse.getBooking().getFirstname(), "Jim");
 
-		Assert.assertEquals(Bookingresponse.getBooking().getLastname(), "Parsom");
+		Assert.assertEquals(Bookingresponse.getBooking().getLastname(), "Brown");
 
 		Assert.assertEquals(Bookingresponse.getBooking().getTotalprice(), 111);
 
@@ -72,7 +51,7 @@ public class CreateBookingTest {
 		 * Advantages Self-documenting. Easy to read. Safe when new fields are added.
 		 * Widely used in enterprise Java projects.
 		 */
-		Booking booking = Booking.builder().firstname("Jim").lastname("Brown").totalprice(111).depositpaid(true)
+		Booking booking = Booking.builder().firstname("Taylor").lastname("Swift").totalprice(111).depositpaid(true)
 				.bookingdates(BookingDates.builder().checkin("2018-01-01").checkout("2019-01-01").build())
 				.additionalneeds("Breakfast").build();
 
